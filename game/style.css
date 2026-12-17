@@ -1,0 +1,30 @@
+/* Blink & Spot: Twin Postcards — page frame around the game canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #141a33; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+#stage { position: relative; width: min(100vw, 160vh); }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback {
+  position: absolute;
+  inset: auto 0 12px 0;
+  margin: 0;
+  text-align: center;
+  color: #cfd8ff;
+  font-size: 14px;
+  pointer-events: none;
+}
